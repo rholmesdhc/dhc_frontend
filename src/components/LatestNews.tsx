@@ -37,7 +37,7 @@ export default async function LatestNews() {
   let error: string | null = null;
 
   try {
-    const endpoint = process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "http://dhc2.local/graphql";
+    const endpoint = process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "https://dhc-backend-fmc2h0bybshrg3gw.centralus-01.azurewebsites.net/graphql";
     // We add a brief timeout using AbortController to prevent the request from hanging
     // if the endpoint is completely unresponsive locally.
     const controller = new AbortController();
@@ -89,7 +89,7 @@ export default async function LatestNews() {
         {error && (
           <div style={{ padding: '16px', backgroundColor: 'rgba(255,0,0,0.1)', color: 'red', borderRadius: '8px', textAlign: 'center', marginBottom: '20px' }}>
             <p>Could not connect to WordPress backend: {error}</p>
-            <p style={{ fontSize: '0.875rem', marginTop: '8px' }}>Make sure WPGraphQL is active at http://dhc2.local</p>
+            <p style={{ fontSize: '0.875rem', marginTop: '8px' }}>Make sure WPGraphQL is active at https://dhc-backend-fmc2h0bybshrg3gw.centralus-01.azurewebsites.net</p>
           </div>
         )}
 

@@ -41,7 +41,7 @@ export default async function NewsIndexPage() {
   let error: string | null = null;
 
   try {
-    const endpoint = process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "http://dhc2.local/graphql";
+    const endpoint = process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "https://dhc-backend-fmc2h0bybshrg3gw.centralus-01.azurewebsites.net/graphql";
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 8000);
     
