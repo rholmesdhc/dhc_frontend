@@ -176,8 +176,8 @@ export default function OurLocations() {
             </div>
 
             <div className={styles.hoursBlock}>
-              <p><strong>Monday - Thursday:</strong> 7:30am &ndash; 5:30pm</p>
-              <p><strong>Friday:</strong> 7:30am &ndash; 11:30am</p>
+              <p><strong>Monday - Thursday:</strong> 8:00am &ndash; 6:00pm</p>
+              <p><strong>Friday:</strong> 8:00am &ndash; 12:00pm</p>
             </div>
             
             <div className={styles.servicesBlock}>
@@ -390,7 +390,7 @@ export default function OurLocations() {
               </p>
             </div>
             <div className={styles.hoursBlock}>
-              <p><strong>Monday - Thursday:</strong> 8:00am &ndash; 6:00pm</p>
+              <p><strong>Monday - Thursday:</strong> 7:30am &ndash; 5:30pm</p>
               <p><strong>Friday:</strong> 8:00am &ndash; 12:00pm</p>
             </div>
             <div className={styles.servicesBlock}>
@@ -434,6 +434,88 @@ export default function OurLocations() {
           </div>
           <div className={styles.mapCol}>
             <iframe src="https://maps.google.com/maps?q=20400%20Highway%2061,%20Rolling%20Fork,%20MS%2039159&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style={{ border: 0, minHeight: '450px', display: 'block' }} loading="lazy" title="Google Maps displaying Rolling Fork Clinic"></iframe>
+          </div>
+        </div>
+      </div>
+
+      {/* Itta Bena Section */}
+      <div className="container" id="ittabena" style={{ marginTop: '80px', paddingTop: '80px', borderTop: '1px solid #eaeaea' }}>
+        <div className={styles.grid}>
+          <div className={styles.infoCol}>
+            <h1 className={styles.title}>Delta Health Center | Itta Bena</h1>
+            <div className={styles.contactBlock}>
+              <p>103 Basket Street<br />Itta Bena, MS 38941</p>
+              <br />
+              <p>
+                <strong>Phone:</strong> <a href="tel:6626444865">(662) 644-4865</a><br />
+                <strong>Fax:</strong> (662) 579-3447
+              </p>
+            </div>
+            <div className={styles.hoursBlock}>
+              <p><strong>Monday - Thursday:</strong> 7:30am &ndash; 5:30pm</p>
+              <p><strong>Friday:</strong> 7:30am &ndash; 11:30am</p>
+            </div>
+            <div className={styles.servicesBlock}>
+              <h3 className={styles.servicesTitle}>Medical Services Provided</h3>
+              <ul className={styles.servicesList}>
+                <li>Family Medical Care</li>
+              </ul>
+            </div>
+          </div>
+          <div className={styles.mapCol}>
+            <iframe src="https://maps.google.com/maps?q=103%20Basket%20Street,%20Itta%20Bena,%20MS%2038941&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style={{ border: 0, minHeight: '450px', display: 'block' }} loading="lazy" title="Google Maps displaying Itta Bena Clinic"></iframe>
+          </div>
+        </div>
+      </div>
+
+      {/* Medical Mobile Unit Section */}
+      <div className="container" id="mobile-medical" style={{ marginTop: '80px', paddingTop: '80px', borderTop: '1px solid #eaeaea' }}>
+        <div className={styles.grid}>
+          <div className={styles.infoCol}>
+            <h1 className={styles.title}>Delta Health Center | Medical Mobile Unit</h1>
+            <div className={styles.contactBlock}>
+              <p>Based at 702 Martin Luther King Road<br />Mound Bayou, MS 38762</p>
+              <br />
+              <p>
+                <strong>Phone:</strong> <a href="tel:6622711156">(662) 271-1156</a><br />
+                <strong>Fax:</strong> (662) 579-3450
+              </p>
+            </div>
+            <div className={styles.servicesBlock}>
+              <h3 className={styles.servicesTitle}>Medical Services Provided</h3>
+              <ul className={styles.servicesList}>
+                <li>Family Medical Care</li>
+              </ul>
+            </div>
+          </div>
+          <div className={styles.mapCol}>
+            <iframe src="https://maps.google.com/maps?q=702%20Martin%20Luther%20King%20Road,%20Mound%20Bayou,%20MS%2038762&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style={{ border: 0, minHeight: '450px', display: 'block' }} loading="lazy" title="Google Maps displaying Medical Mobile Unit home base"></iframe>
+          </div>
+        </div>
+      </div>
+
+      {/* Dental Mobile Unit Section */}
+      <div className="container" id="mobile-dental" style={{ marginTop: '80px', paddingTop: '80px', borderTop: '1px solid #eaeaea' }}>
+        <div className={styles.grid}>
+          <div className={styles.infoCol}>
+            <h1 className={styles.title}>Delta Health Center | Dental Mobile Unit</h1>
+            <div className={styles.contactBlock}>
+              <p>Based at 702 Martin Luther King Road<br />Mound Bayou, MS 38762</p>
+              <br />
+              <p>
+                <strong>Phone:</strong> <a href="tel:6624302077">(662) 430-2077</a><br />
+                <strong>Fax:</strong> (662) 579-3450
+              </p>
+            </div>
+            <div className={styles.servicesBlock}>
+              <h3 className={styles.servicesTitle}>Services Provided</h3>
+              <ul className={styles.servicesList}>
+                <li>Dental Care</li>
+              </ul>
+            </div>
+          </div>
+          <div className={styles.mapCol}>
+            <iframe src="https://maps.google.com/maps?q=702%20Martin%20Luther%20King%20Road,%20Mound%20Bayou,%20MS%2038762&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style={{ border: 0, minHeight: '450px', display: 'block' }} loading="lazy" title="Google Maps displaying Dental Mobile Unit home base"></iframe>
           </div>
         </div>
       </div>

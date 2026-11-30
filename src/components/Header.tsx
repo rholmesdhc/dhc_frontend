@@ -82,12 +82,15 @@ const Header = () => {
                 <Link href="/our-locations#greenville-south">Greenville South</Link>
                 <Link href="/our-locations#greenville-central">Greenville Central</Link>
                 <Link href="/our-locations#indianola">Indianola</Link>
+                <Link href="/our-locations#ittabena">Itta Bena</Link>
                 <Link href="/our-locations#cleveland">Cleveland</Link>
                 <Link href="/our-locations#hollandale">Hollandale</Link>
                 <Link href="/our-locations#leland">Leland</Link>
                 <Link href="/our-locations#moorhead">Moorhead</Link>
                 <Link href="/our-locations#rollingfork">Rolling Fork</Link>
                 <Link href="/our-locations#rosedale">Rosedale</Link>
+                <Link href="/our-locations#mobile-medical">Medical Mobile Unit</Link>
+                <Link href="/our-locations#mobile-dental">Dental Mobile Unit</Link>
               </div>
             </div>
 

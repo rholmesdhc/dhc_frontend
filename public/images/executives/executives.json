@@ -17,11 +17,6 @@
     "link": "/find-a-provider/1"
   },
   {
-    "name": "Myrtis Small",
-    "title": "Director of Human Resources & Credentialing",
-    "image": "/images/Delta_Health_Center_Exec_Staff/Myrtis_Small_Exec_Staff_2.png"
-  },
-  {
     "name": "L. Don Cole, CPA, CIA",
     "title": "Interim Chief Financial Officer",
     "image": "/images/Delta_Health_Center_Exec_Staff/L_Don_Cole_Exec_Staff_2.png"
@@ -30,12 +25,6 @@
     "name": "Robin Boyles",
     "title": "Chief Program Planning & Development Officer",
     "image": "/images/Delta_Health_Center_Exec_Staff/Robin_Boyles_Exec_Staff_2.png"
-  },
-  {
-    "name": "Alyssa Simmons",
-    "title": "Associate Deputy CEO, FNP",
-    "image": "/images/Delta_Health_Center_Exec_Staff/Alyssa_Simmons_Exec_Staff_2.png",
-    "link": "/find-a-provider/15"
   },
   {
     "name": "Amanda Lacaze",
@@ -62,10 +51,5 @@
     "name": "Heather M. Miles",
     "title": "Chief Financial Officer - Revenue Cycle Services",
     "image": "/images/Delta_Health_Center_Exec_Staff/Heather_Miles_Exec_Staff_2.png"
-  },
-  {
-    "name": "Cajanique Ollie",
-    "title": "Director Of Registration",
-    "image": "/images/Delta_Health_Center_Exec_Staff/Cajanique_Ollie_Exec_Staff_2.png"
   }
 ]

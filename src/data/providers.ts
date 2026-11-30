@@ -87,31 +87,6 @@ export const providersData = [
     ]
   },
   {
-    id: 3,
-    name: 'Dr. Braveen Ragunanthan',
-    title: 'MD, MPH, FAAP | Pediatrics',
-    certifications: 'Board Certified | Pediatrics',
-    specialty: 'Pediatrics',
-    image: '/images/Delta_Health_Center_Providers/Braveen_Ragunanthan_Provider_2.png',
-    slug: '3',
-    gender: 'Male',
-    pronouns: 'He/Him',
-    languages: 'English',
-    bio: [
-      "Dr. Braveen Ragunanthan, M.D., MPH, FAAP, is a board-certified pediatrician deeply committed to providing comprehensive, compassionate care to children and families across the Delta region. A proud graduate of the Virginia Commonwealth University School of Medicine, Dr. Ragunanthan brings a wealth of specialized knowledge to the Delta Health Center in Mound Bayou. With a Master of Public Health degree alongside his medical doctorate, he approaches pediatric care holistically, focusing not just on treating illness, but on community health, preventative medicine, and healthy childhood development.",
-      "Dr. Ragunanthan has a profound clinical focus on developmental and behavioral health. He is highly experienced in guiding families through complex diagnoses such as autism spectrum disorder, sensory processing disorder, and speech and language delays. He understands that every child's developmental journey is unique, and he works tirelessly to ensure his patients have access to the early interventions and supportive care they need to thrive.",
-      "Known by his patients' families for his thorough communication and warm, reassuring bedside manner, Dr. Ragunanthan treats every child with the utmost dedication. Whether managing common pediatric conditions or supporting complex developmental needs, he is a steadfast advocate for the health, happiness, and future of his young patients."
-    ],
-    workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
-    education: [
-      'Doctor of Medicine - Virginia Commonwealth University',
-      'Master of Public Health'
-    ],
-    associations: [
-      'Fellow of the American Academy of Pediatrics (FAAP)'
-    ]
-  },
-  {
     id: 4,
     name: 'Dr. Dominick Trinca',
     title: 'MD | Family Medicine',
@@ -403,8 +378,8 @@ export const providersData = [
       'Doctor of Nursing Practice from the University of Tennessee Health Sciences Center'
     ],
     associations: [
-      'Mississippi Nurses’ Association',
-      'American Nurses’ Association'
+      'Mississippi Nursesâ€™ Association',
+      'American Nursesâ€™ Association'
     ]
   },
   {
@@ -514,10 +489,10 @@ export const providersData = [
       "Baylee Palasini is a proud Pharmacist at Delta Health Center, serving in the same rural community that helped shape her into the woman she is today.",
       "Baylee is originally from Leland, Mississippi, and after earning her Bachelor of Science in Pharmaceutical Sciences and Doctor of Pharmacy degrees from the University of Tennessee Health Science Center, she knew her purpose was to return home and give back to her community.",
       "Delta Health Center has provided care to some of the most vulnerable communities in the Mississippi Delta, ensuring that individuals and families have access to the health services they deserve.",
-      "Through our pharmacy, we work to make medications affordable and accessible, while educating patients on safe and effective use—because health care should never be out of reach.",
-      "For Baylee, being a pharmacist is more than a career—it’s a calling. She is passionate about helping others, building trust within the community, and making a difference in the lives of her patients. She is committed to providing individualized services, while treating every patient with the compassion, respect, and attention they deserve.",
+      "Through our pharmacy, we work to make medications affordable and accessible, while educating patients on safe and effective useâ€”because health care should never be out of reach.",
+      "For Baylee, being a pharmacist is more than a careerâ€”itâ€™s a calling. She is passionate about helping others, building trust within the community, and making a difference in the lives of her patients. She is committed to providing individualized services, while treating every patient with the compassion, respect, and attention they deserve.",
       "Serving at Delta Health Center allows her to be part of something bigger: improving lives, closing gaps in health care, and giving hope to the place she will always call home.",
-      "Outside of pharmacy, Baylee enjoys spending time with family and friends. She comes from a big sports family—so you can usually find her cheering on a game or making memories with the people she loves."
+      "Outside of pharmacy, Baylee enjoys spending time with family and friends. She comes from a big sports familyâ€”so you can usually find her cheering on a game or making memories with the people she loves."
     ],
     workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
     education: [
@@ -547,6 +522,45 @@ export const providersData = [
     associations: [
       'American Academy of Physician Associates (AAPA)'
     ]
+  },
+  {
+    id: 31,
+    name: 'Dr. Drahea Martin',
+    title: 'DDS | Dentistry',
+    certifications: 'DDS | Dentistry',
+    specialty: 'Dentistry',
+    image: '/images/Delta_Health_Center_Providers/Drahea_Martin_Provider_2.png',
+    slug: '31',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "Dr. Drahea Martin, DDS, is a Memphis native and a graduate of the University of Tennessee Health Science Center College of Dentistry. She is passionate about providing compassionate, patient-centered dental care and improving oral health in underserved communities.",
+      "Dr. Martin is dedicated to patient education, preventive care, and helping every patient feel comfortable and confident in their smile. She sees patients at the Dr. Warren Inge Dental Center in Mound Bayou and at the Hollandale Dental Clinic."
+    ],
+    education: [
+      'Doctor of Dental Surgery - University of Tennessee Health Science Center College of Dentistry'
+    ]
+  },
+  {
+    id: 32,
+    name: 'Dr. Waynesha Blaylock',
+    title: 'MD | Internal Medicine & Pediatrics',
+    certifications: 'MD | Internal Medicine & Pediatrics',
+    specialty: 'Internal Medicine & Pediatrics',
+    image: '/images/Delta_Health_Center_Providers/Waynesha_Blaylock_Provider_2.png',
+    slug: '32',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "Dr. Waynesha Blaylock, MD, is a Mississippi native who has returned home to provide compassionate, patient-centered care for both children and adults. A graduate of Brown University, she completed her Internal Medicine-Pediatrics residency at the University of Pittsburgh Medical Center, where she served as Chief Resident.",
+      "Dr. Blaylock is passionate about preventive care, health equity, and helping patients and families achieve lifelong wellness. She sees patients at the Dr. H. Jack Geiger Medical Center in Mound Bayou."
+    ],
+    education: [
+      'Internal Medicine-Pediatrics Residency (Chief Resident) - University of Pittsburgh Medical Center',
+      'Brown University'
+    ]
   }
 ];
 
@@ -557,8 +571,6 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
     case 15: // Alyssa Simmons
       return { name: 'Indianola', anchor: 'indianola' };
     case 2: // Dr. Simone Moore
-      return { name: 'Mound Bayou', anchor: 'moundbayou' };
-    case 3: // Dr. Braveen Ragunanthan
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
     case 4: // Dr. Dominick Trinca
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
@@ -595,6 +607,10 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
     case 28: // Baylee Palasini
       return { name: 'Indianola', anchor: 'indianola' };
     case 25: // Megan Mccoy
+      return { name: 'Mound Bayou', anchor: 'moundbayou' };
+    case 31: // Dr. Drahea Martin (also Hollandale)
+      return { name: 'Mound Bayou Dental & Hollandale', anchor: 'moundbayou-dental' };
+    case 32: // Dr. Waynesha Blaylock
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
     default:
       return { name: 'Mound Bayou', anchor: 'moundbayou' };

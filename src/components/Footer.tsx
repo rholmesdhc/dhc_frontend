@@ -50,12 +50,8 @@ const Footer = () => {
           <div className={styles.col3}>
             <h3 className={styles.colTitle}>Careers at DHC</h3>
             <Link href="/careers" className={styles.careerImageLink}>
-              <img src="/images/Delta_Health_Center_Exec_Staff/Myrtis_Small_Exec_Staff_2.png" alt="Careers at DHC" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '8px' }} />
+              <img src="/images/careers_provider.jpg" alt="Careers at DHC" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '8px' }} />
             </Link>
-            <div className={styles.careerInfo}>
-              <div className={styles.careerName}>Myrtis Small</div>
-              <div className={styles.careerTitle}>Director of Human Resources & Credentialing</div>
-            </div>
           </div>
 
           {/* Column 4: Badges */}
@@ -67,6 +63,7 @@ const Footer = () => {
               <img src="/images/badges/advancing-hit.png" alt="Advancing HIT for Quality 2025" className={styles.badgeImage} />
               <img src="/images/badges/2026_ACE_Bronze.png" alt="Access Enhancer Bronze 2026" className={styles.badgeImage} />
               <img src="/images/badges/aha-gold.png" alt="AHA Check Change Control Cholesterol Gold 2023" className={styles.badgeImage} />
+              <img src="/images/badges/aha-target-bp-silver-plus-2026.png" alt="American Heart Association Target: BP Silver+ 2026" className={styles.badgeImage} />
               <img src="/images/badges/ftca-badge.png" alt="FTCA Deemed Health Center" className={styles.badgeImage} />
             </div>
           </div>
