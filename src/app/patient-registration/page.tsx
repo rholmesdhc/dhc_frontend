@@ -88,6 +88,50 @@ export default function PatientRegistration() {
           </div>
         </div>
       </section>
+
+      {/* Patient Registration Forms */}
+      <section className={styles.formsSection} id="registration-forms" aria-labelledby="registration-forms-title">
+        <div className="container">
+          <h2 id="registration-forms-title" className={styles.formsTitle}>Patient Registration Forms</h2>
+          <p className={styles.formsIntro}>
+            Save time at your visit by downloading, printing, and completing your registration form before you arrive.
+            Please bring the completed form, your photo ID, and your insurance card to your appointment.
+          </p>
+          <div className={styles.formsGrid}>
+            <a
+              id="download-registration-form-english"
+              className={styles.formCard}
+              href="/documents/DHC-Patient-Registration-Form-English-2026.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              hrefLang="en"
+            >
+              <span className={styles.formIcon} aria-hidden="true">PDF</span>
+              <span className={styles.formText}>
+                <span className={styles.formName}>Patient Registration Form (English)</span>
+                <span className={styles.formMeta}>2026 Edition · PDF</span>
+              </span>
+              <span className={styles.formAction}>Download →</span>
+            </a>
+            <a
+              id="download-registration-form-spanish"
+              className={styles.formCard}
+              href="/documents/DHC-Patient-Registration-Form-Spanish-2026.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              hrefLang="es"
+              lang="es"
+            >
+              <span className={styles.formIcon} aria-hidden="true">PDF</span>
+              <span className={styles.formText}>
+                <span className={styles.formName}>Formulario de Registro del Paciente (Español)</span>
+                <span className={styles.formMeta}>Edición 2026 · PDF</span>
+              </span>
+              <span className={styles.formAction}>Descargar →</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
