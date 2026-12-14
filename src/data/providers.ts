@@ -6,7 +6,8 @@ export const specialties = [
   'Pediatrics',
   'Pharmacy',
   'Physical Therapy',
-  'Behavioral Health'
+  'Behavioral Health',
+  'Women\'s Health'
 ];
 
 export const providersData = [
@@ -179,26 +180,6 @@ export const providersData = [
     workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
     education: [
       'Ph.D. in Clinical Psychology',
-    ],
-    associations: []
-  },
-  {
-    id: 13,
-    name: 'Dr. Inge Ford',
-    title: 'DMD | Dentistry',
-    specialty: 'Dentistry',
-    image: '/images/Delta_Health_Center_Providers/Inge_Ford_Provider_2.png',
-    slug: '13',
-    gender: 'Female',
-    pronouns: 'She/Her',
-    languages: 'English',
-    bio: [
-      "Inge Ford, DMD, is a premier Doctor of Medicine in Dentistry and a distinguished member of both the clinical and executive teams at the Delta Health Center. Combining an extensive clinical background with robust strategic leadership, Dr. Ford ensures that patients across the Delta have access to modern, high-quality dental care and preventative oral hygiene services.",
-      "Beyond her time in the clinic restoring smiles and treating complex dental concerns, Dr. Ford acts as a key administrative leader within DHC's executive board. Her dual-role leadership drives forward the organization's mission to bridge the gap in oral health equity throughout the community."
-    ],
-    workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
-    education: [
-      'Doctor of Medicine in Dentistry (DMD)'
     ],
     associations: []
   },
@@ -561,6 +542,87 @@ export const providersData = [
       'Internal Medicine-Pediatrics Residency (Chief Resident) - University of Pittsburgh Medical Center',
       'Brown University'
     ]
+  },
+  {
+    id: 33,
+    name: 'LaSheena Armstrong',
+    title: 'CNM | Women\'s Health & Midwifery',
+    certifications: 'MSN, CNM, RNC-OB, MBA | Certified Nurse Midwife',
+    specialty: 'Women\'s Health',
+    image: '/images/Delta_Health_Center_Providers/LaSheena_Armstrong_Provider_2.jpg',
+    slug: '33',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "LaSheena Armstrong is a Certified Nurse Midwife at Delta Health Center in Mound Bayou, caring for women through prenatal and postpartum care, well-woman and problem-focused gynecology visits, menopause, family planning, and preconception care. A Mississippi Delta native and Delta State University graduate, she brings more than a decade of obstetric and women's health nursing experience, including labor and delivery, OB, and hospital nursing leadership roles at Greenwood Leflore Hospital, Baptist Memorial Health Care, Bolivar Medical Center, and Delta Regional Medical Center.",
+      "Her goal is to change the landscape of maternity care in the Delta's maternity deserts and to improve access to high-quality care for all women and newborns."
+    ],
+    education: [
+      'Master of Science, Nurse-Midwifery - Frontier Nursing University',
+      'Master of Business Administration, Health Care Administration - Bethel University',
+      'Master\'s Degree, Executive Nursing Administration - University of South Alabama',
+      'Bachelor of Science in Nursing (Cum Laude) - Delta State University'
+    ],
+    associations: [
+      'American College of Nurse-Midwives',
+      'Association of Women\'s Health, Obstetric and Neonatal Nurses (AWHONN)',
+      'Sigma Theta Tau International Honor Society of Nursing'
+    ]
+  },
+  {
+    id: 35,
+    name: 'Yalinda Roach',
+    title: 'FNP | Family Medicine',
+    certifications: 'FNP | Family Nurse Practitioner',
+    specialty: 'Family Medicine',
+    image: '/images/Delta_Health_Center_Providers/Yalinda_Roach_Provider.jpg',
+    slug: '35',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "Yalinda Roach is a Family Nurse Practitioner providing comprehensive primary care at Delta Health Center in Itta Bena. She has served patients across Mississippi in community health and hospital settings, caring for patients of all ages.",
+      "Yalinda focuses on preventive care, chronic disease management, and building lasting relationships with the patients and families she serves."
+    ]
+  },
+  {
+    id: 36,
+    name: 'Sereka Walker',
+    title: 'DNP, APRN, FNP-BC | Family Medicine',
+    certifications: 'DNP, APRN, FNP-BC | Family Nurse Practitioner',
+    specialty: 'Family Medicine',
+    image: '/images/Delta_Health_Center_Providers/Sereka_Walker_Provider.jpg',
+    slug: '36',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "Dr. Sereka Walker, DNP, APRN, FNP-BC, is a board-certified Family Nurse Practitioner at Delta Health Center's Greenville South location. A Doctor of Nursing Practice, she provides comprehensive primary care for patients of all ages across the Mississippi Delta.",
+      "Dr. Walker is dedicated to preventive care, chronic disease management, and patient education, helping individuals and families take an active role in their health."
+    ]
+  },
+  {
+    id: 37,
+    name: 'Kajuandra Chandler-McDuffy',
+    title: 'DNP, APRN, FNP-C | Family Medicine',
+    certifications: 'DNP, APRN, FNP-C | Family Nurse Practitioner',
+    specialty: 'Family Medicine',
+    image: '/images/Delta_Health_Center_Providers/Kajuandra_Chandler_McDuffy_Provider_3.jpg',
+    slug: '37',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "Dr. Kajuandra Chandler-McDuffy, DNP, APRN, FNP-C, is a board-certified Family Nurse Practitioner at Delta Health Center. She brings more than 17 years of nursing and healthcare experience across acute care, primary care, emergency, and rural health settings in the Mid-South and Mississippi Delta, including community health and occupational medicine practice.",
+      "Dr. Chandler-McDuffy is committed to providing accessible, high-quality primary care to patients and families throughout the Delta."
+    ],
+    education: [
+      'Doctor of Nursing Practice, Family Nurse Practitioner - Mississippi University for Women'
+    ],
+    associations: [
+      'Sigma Theta Tau International Honor Society of Nursing'
+    ]
   }
 ];
 
@@ -578,8 +640,6 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
       return { name: 'Hollandale', anchor: 'hollandale' };
     case 12: // Dr. Nadia Bethley
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
-    case 13: // Dr. Inge Ford
-      return { name: 'Mound Bayou', anchor: 'moundbayou-dental' };
     case 30: // Dr. Marquinet Hence
       return { name: 'Mound Bayou', anchor: 'moundbayou-dental' };
     case 14: // Dr. Lauren Adams
@@ -612,6 +672,14 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
       return { name: 'Mound Bayou Dental & Hollandale', anchor: 'moundbayou-dental' };
     case 32: // Dr. Waynesha Blaylock
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
+    case 33: // LaSheena Armstrong
+      return { name: 'Mound Bayou', anchor: 'moundbayou' };
+    case 35: // Yalinda Roach
+      return { name: 'Itta Bena', anchor: 'ittabena' };
+    case 36: // Sereka Walker
+      return { name: 'Greenville South', anchor: 'greenville-south' };
+    case 37: // Kajuandra Chandler-McDuffy — location TBD
+      return null;
     default:
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
   }

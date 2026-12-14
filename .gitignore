@@ -176,3 +176,6 @@ deploy_remote_build.js
 deploy-wp.js
 __pycache__/
 zip_src.py
+
+# Internal meeting notes / emails
+/docs/

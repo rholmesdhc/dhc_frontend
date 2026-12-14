@@ -32,8 +32,6 @@ export default function DentalCarePage() {
           <div className={styles.heroContent}>
             <h1 className={styles.heroTitle}>Dental Care</h1>
             <p className={styles.heroSubtitle}>Preventative & Restorative</p>
-            <br />
-            <p className={styles.heroSubtitle}>Dental Services Director: Dr. Inge Ford</p>
           </div>
         </section>
       </div>
@@ -42,7 +40,7 @@ export default function DentalCarePage() {
       <section className={styles.topSection}>
         <img 
           src="/images/dental/dentist_inge_ford_working.png" 
-          alt="Dr. Inge Ford working on patient" 
+          alt="Dentist caring for a patient" 
           className={styles.heroCutout} 
         />
         <hr className={styles.orangeDivider} />
