@@ -571,6 +571,29 @@ export const providersData = [
     ]
   },
   {
+    id: 34,
+    name: 'Kimberly Houzah',
+    title: 'FNP | Family Medicine',
+    certifications: 'APRN, FNP | Family Nurse Practitioner',
+    specialty: 'Family Medicine',
+    image: '/images/Delta_Health_Center_Providers/Kimberly_Houzah_Provider.jpg',
+    slug: '34',
+    gender: 'Female',
+    pronouns: 'She/Her',
+    languages: 'English',
+    bio: [
+      "Kimberly Houzah is a Family Nurse Practitioner providing primary and urgent care at Delta Health Center in Rolling Fork. She brings years of healthcare experience spanning acute care, chronic disease management, and multi-specialty surgical services, with nursing and nurse practitioner roles at Mississippi Baptist Health Systems, MainStreet Family Care, Regional One Health, and Emory University Hospital.",
+      "Kimberly is committed to delivering culturally competent, holistic, high-quality care that meets the needs of patients and families in the rural Delta."
+    ],
+    education: [
+      'Master of Science, Family Nurse Practitioner - University of Memphis',
+      'Bachelor of Science in Nursing - Alcorn State University'
+    ],
+    associations: [
+      'American Association of Nurse Practitioners'
+    ]
+  },
+  {
     id: 35,
     name: 'Yalinda Roach',
     title: 'FNP | Family Medicine',
@@ -674,6 +697,8 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
     case 33: // LaSheena Armstrong
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
+    case 34: // Kimberly Houzah
+      return { name: 'Rolling Fork', anchor: 'rollingfork' };
     case 35: // Yalinda Roach
       return { name: 'Itta Bena', anchor: 'ittabena' };
     case 36: // Sereka Walker
