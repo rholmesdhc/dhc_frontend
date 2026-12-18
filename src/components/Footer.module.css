@@ -8,9 +8,9 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 1.2fr 1fr 1fr 1.5fr;
+  grid-template-columns: 1.2fr 1fr 1fr;
   gap: 40px;
-  margin-bottom: 60px;
+  margin-bottom: 48px;
 }
 
 .careerImageLink {
@@ -42,6 +42,50 @@
   color: #fff;
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(67, 181, 129, 0.25);
+}
+
+.afterHours {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  max-width: 320px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.afterHoursHeading {
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0 0 2px;
+  font-size: 0.9rem;
+}
+
+.afterHoursText {
+  margin: 0 0 4px;
+  color: var(--color-text-main);
+  font-weight: 600;
+}
+
+.afterHoursEmergency {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.afterHoursPhone {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.afterHoursPhone:hover {
+  text-decoration: underline;
+}
+
+.afterHoursDivider {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.06);
+  margin: 10px 0;
 }
 
 .careerImageLink:hover {
@@ -132,16 +176,31 @@
   color: var(--color-primary);
 }
 
+.badgesSection {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 36px 0 48px;
+  text-align: center;
+}
+
+.badgesTitle {
+  font-size: 1.35rem;
+  font-family: 'Outfit', serif;
+  color: var(--color-primary);
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
 .badgesGrid {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  justify-content: center;
+  gap: 24px;
   align-items: center;
 }
 
 .badgeImage {
-  width: 140.625px;
-  height: 120.3px;
+  width: 125px;
+  height: 108px;
   object-fit: contain;
   transition: transform var(--transition-fast);
 }
@@ -165,6 +224,7 @@
     gap: 40px;
   }
   .badgesGrid {
-    justify-content: flex-start;
+    justify-content: center;
+    gap: 16px;
   }
 }

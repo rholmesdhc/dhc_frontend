@@ -22,7 +22,7 @@ export default async function ProviderDetail({ params }: { params: Promise<{ id:
   } else if (provider.name.includes('Alyssa Simmons')) {
     credential = 'FNP';
   } else {
-    const credentialPatterns = ['FNP', 'NP', 'PMHNP', 'DNP', 'MD', 'PhD', 'PharmD', 'PA', 'R.Ph.'];
+    const credentialPatterns = ['FNP', 'NP', 'PMHNP', 'DNP', 'DPT', 'UDN-C', 'MD', 'PhD', 'PharmD', 'PA', 'R.Ph.'];
     if (credentialPatterns.some(pat => provider.title.includes(pat))) {
       credential = provider.title;
     }

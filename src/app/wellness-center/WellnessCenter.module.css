@@ -128,7 +128,68 @@
 .rightColumn {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 28px;
+}
+
+.teamCard {
+  background: #f8fafc;
+  border: 1px solid rgba(0, 48, 135, 0.08);
+  border-radius: var(--radius-md, 12px);
+  padding: 24px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.teamHeading {
+  font-family: 'Outfit', sans-serif;
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.teamMember {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.teamPhoto {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.teamName {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a2a50;
+  margin: 0 0 2px;
+}
+
+.teamCredentials {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #4a5568;
+  margin: 0 0 4px;
+}
+
+.teamRole {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 0;
 }
 
 .infoCard {

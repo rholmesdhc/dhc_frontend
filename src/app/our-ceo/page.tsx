@@ -14,7 +14,7 @@ export default function OurCEO() {
     <>
       <div className="container">
         <section className={styles.hero}>
-          <img src="/images/provider_hero.png" alt="Our CEO Hero" className={styles.heroBg} />
+          <img src="/images/geiger_building_banner.jpg" alt="Dr. H. Jack Geiger Medical Center" className={styles.heroBg} />
           <div className={styles.heroOverlay}></div>
           <div className={styles.heroContent}>
             <h1 className={styles.heroTitle}>Our CEO</h1>

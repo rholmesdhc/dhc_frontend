@@ -30,6 +30,23 @@ const Footer = () => {
             <div className={styles.contactBtnWrapper}>
               <Link href="/contact" className={styles.contactFormBtn}>Contact Us Form</Link>
             </div>
+            <div className={styles.afterHours}>
+              <p className={styles.afterHoursHeading}>For After Hours Services</p>
+              <p className={styles.afterHoursText}>
+                Call <a href="tel:6627418800" className={styles.afterHoursPhone}>662-741-8800</a>
+              </p>
+              <p className={styles.afterHoursEmergency}>
+                For emergency, call <a href="tel:911" className={styles.afterHoursPhone}>911</a> or go to your nearest emergency room.
+              </p>
+              <div className={styles.afterHoursDivider} />
+              <p className={styles.afterHoursHeading}>Para los Servicios Después de Horario</p>
+              <p className={styles.afterHoursText}>
+                Llame al <a href="tel:6627418800" className={styles.afterHoursPhone}>662-741-8800</a>
+              </p>
+              <p className={styles.afterHoursEmergency}>
+                Para emergencias, llame al <a href="tel:911" className={styles.afterHoursPhone}>911</a> o vaya a su sala de emergencias más cercana.
+              </p>
+            </div>
           </div>
 
           {/* Column 2: Links */}
@@ -53,19 +70,19 @@ const Footer = () => {
               <img src="/images/careers_provider.jpg" alt="Careers at DHC" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '8px' }} />
             </Link>
           </div>
+        </div>
 
-          {/* Column 4: Badges */}
-          <div className={styles.col4}>
-            <h3 className={styles.colTitle}>Federally Qualified Health Center</h3>
-            <div className={styles.badgesGrid}>
-              <img src="/images/badges/national-quality-leader.png" alt="National Quality Leader 2025" className={styles.badgeImage} />
-              <img src="/images/badges/high-value-care.png" alt="High-Value Care 2025" className={styles.badgeImage} />
-              <img src="/images/badges/advancing-hit.png" alt="Advancing HIT for Quality 2025" className={styles.badgeImage} />
-              <img src="/images/badges/2026_ACE_Bronze.png" alt="Access Enhancer Bronze 2026" className={styles.badgeImage} />
-              <img src="/images/badges/aha-gold.png" alt="AHA Check Change Control Cholesterol Gold 2023" className={styles.badgeImage} />
-              <img src="/images/badges/aha-target-bp-silver-plus-2026.png" alt="American Heart Association Target: BP Silver+ 2026" className={styles.badgeImage} />
-              <img src="/images/badges/ftca-badge.png" alt="FTCA Deemed Health Center" className={styles.badgeImage} />
-            </div>
+        {/* Bottom Row: FQHC Badges */}
+        <div className={styles.badgesSection}>
+          <h3 className={styles.badgesTitle}>Federally Qualified Health Center</h3>
+          <div className={styles.badgesGrid}>
+            <img src="/images/badges/national-quality-leader.png" alt="National Quality Leader 2025" className={styles.badgeImage} />
+            <img src="/images/badges/high-value-care.png" alt="High-Value Care 2025" className={styles.badgeImage} />
+            <img src="/images/badges/advancing-hit.png" alt="Advancing HIT for Quality 2025" className={styles.badgeImage} />
+            <img src="/images/badges/2026_ACE_Bronze.png" alt="Access Enhancer Bronze 2026" className={styles.badgeImage} />
+            <img src="/images/badges/aha-gold.png" alt="AHA Check Change Control Cholesterol Gold 2023" className={styles.badgeImage} />
+            <img src="/images/badges/aha-target-bp-silver-plus-2026.png" alt="American Heart Association Target: BP Silver+ 2026" className={styles.badgeImage} />
+            <img src="/images/badges/ftca-badge.png" alt="FTCA Deemed Health Center" className={styles.badgeImage} />
           </div>
         </div>
       </div>

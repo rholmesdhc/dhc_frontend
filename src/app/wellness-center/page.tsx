@@ -23,7 +23,7 @@ export default function WellnessCenterPage() {
               Empowering you to live a healthier, longer, and more vibrant life through holistic care and active lifestyle management.
             </p>
             <br />
-            <p className={styles.heroSubtitle}>Wellness Center Director - Ryan Matthews</p>
+            <p className={styles.heroSubtitle}>Wellness Center Director - Ryan Matthews, MS, EdS, NASM-CPT</p>
           </div>
         </section>
       </div>
@@ -59,30 +59,58 @@ export default function WellnessCenterPage() {
             </p>
           </div>
 
-          <ProgramContactSidebar 
-            title="For More Information"
-            description="To learn more about our fitness programs, membership options, and wellness classes, please contact our team directly."
-            phoneDisplay="662-741-8916"
-            phoneHref="tel:6627418916"
-            customLocations={[
-              {
-                name: "Location & Hours",
-                address: (
-                  <>
-                    Delta Health Center<br />
-                    702 Martin Luther King Road<br />
-                    Mound Bayou, MS 38762
-                  </>
-                ),
-                hours: (
-                  <>
-                    <strong>Monday - Friday:</strong><br />
-                    7:00 AM &ndash; 7:00 PM
-                  </>
-                )
-              }
-            ]}
-          />
+          <div className={styles.rightColumn}>
+            <div className={styles.teamCard}>
+              <h3 className={styles.teamHeading}>Wellness Center Team</h3>
+              <div className={styles.teamGrid}>
+                <div className={styles.teamMember}>
+                  <img
+                    src="/images/wellness-center/Ryan_Matthews.png"
+                    alt="Ryan Matthews, MS, EdS, NASM-CPT, Director"
+                    className={styles.teamPhoto}
+                  />
+                  <p className={styles.teamName}>Ryan Matthews</p>
+                  <p className={styles.teamCredentials}>MS, EdS, NASM-CPT</p>
+                  <p className={styles.teamRole}>Director</p>
+                </div>
+                <div className={styles.teamMember}>
+                  <img
+                    src="/images/wellness-center/Tommy_Williams.png"
+                    alt="Tommie Williams, MS, ISSA-CPT, Trainer"
+                    className={styles.teamPhoto}
+                  />
+                  <p className={styles.teamName}>Tommie Williams</p>
+                  <p className={styles.teamCredentials}>MS, ISSA-CPT</p>
+                  <p className={styles.teamRole}>Trainer</p>
+                </div>
+              </div>
+            </div>
+
+            <ProgramContactSidebar 
+              title="For More Information"
+              description="To learn more about our fitness programs, membership options, and wellness classes, please contact our team directly."
+              phoneDisplay="662-741-8916"
+              phoneHref="tel:6627418916"
+              customLocations={[
+                {
+                  name: "Location & Hours",
+                  address: (
+                    <>
+                      Delta Health Center<br />
+                      702 Martin Luther King Road<br />
+                      Mound Bayou, MS 38762
+                    </>
+                  ),
+                  hours: (
+                    <>
+                      <strong>Monday - Friday:</strong><br />
+                      7:00 AM &ndash; 7:00 PM
+                    </>
+                  )
+                }
+              ]}
+            />
+          </div>
 
         </div>
       </div>

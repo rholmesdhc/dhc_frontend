@@ -41,7 +41,7 @@ export default function PhysicalTherapy() {
               At Delta Health Center, our Physical Therapy department is dedicated to helping you regain your strength, mobility, and independence. Whether you are recovering from a recent surgery, managing a chronic condition, or overcoming a sports injury, our expert team provides compassionate, evidence-based care tailored to your unique goals.
             </p>
             <p className={styles.textParagraph}>
-              Led by highly specialized professionals, including Dr. Lauren Adams, PhD in Physical Therapy, our clinic utilizes state-of-the-art equipment and modern therapeutic techniques. We believe in treating the whole person, not just the symptom, ensuring a holistic approach to your long-term recovery.
+              Led by highly specialized professionals, including Dr. Lauren Adams, DPT, UDN-C, our clinic utilizes state-of-the-art equipment and modern therapeutic techniques. We believe in treating the whole person, not just the symptom, ensuring a holistic approach to your long-term recovery.
             </p>
 
             <h2 className={styles.orangeHeading}>Our Specialized Services</h2>

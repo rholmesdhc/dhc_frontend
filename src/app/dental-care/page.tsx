@@ -39,8 +39,8 @@ export default function DentalCarePage() {
       {/* Top Hero Section */}
       <section className={styles.topSection}>
         <img 
-          src="/images/dental/dentist_inge_ford_working.png" 
-          alt="Dentist caring for a patient" 
+          src="/images/dental/dentist_drahea_martin_working.png" 
+          alt="Dr. Drahea Martin caring for a patient" 
           className={styles.heroCutout} 
         />
         <hr className={styles.orangeDivider} />

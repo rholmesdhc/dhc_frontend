@@ -207,9 +207,9 @@ export const providersData = [
   {
     id: 14,
     name: 'Dr. Lauren Adams',
-    title: 'PhD | Physical Therapy',
+    title: 'DPT, UDN-C | Physical Therapy',
     specialty: 'Physical Therapy',
-    image: '/images/Delta_Health_Center_Providers/Lauren_Adams_Provider_2.png',
+    image: '/images/Delta_Health_Center_Providers/Lauren_Adams_Provider_3.png',
     slug: '14',
     gender: 'Female',
     pronouns: 'She/Her',
@@ -220,8 +220,7 @@ export const providersData = [
     ],
     workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
     education: [
-      'Doctor of Physical Therapy',
-      'Ph.D.'
+      'Doctor of Physical Therapy (DPT)'
     ],
     associations: []
   },
@@ -251,7 +250,7 @@ export const providersData = [
     title: 'PMHNP-BC | Family Medicine & Behavioral Health',
     certifications: 'Fam Med & Behavioral Health',
     specialty: 'Family Medicine & Behavioral Health',
-    image: '/images/Delta_Health_Center_Providers/Sherrica_Smith_Provider_2.png',
+    image: '/images/Delta_Health_Center_Providers/Sherrica_Smith_Provider_3.png',
     slug: '17',
     gender: 'Female',
     pronouns: 'She/Her',
@@ -359,8 +358,8 @@ export const providersData = [
       'Doctor of Nursing Practice from the University of Tennessee Health Sciences Center'
     ],
     associations: [
-      'Mississippi Nursesâ€™ Association',
-      'American Nursesâ€™ Association'
+      'Mississippi Nurses’ Association',
+      'American Nurses’ Association'
     ]
   },
   {
@@ -470,17 +469,19 @@ export const providersData = [
       "Baylee Palasini is a proud Pharmacist at Delta Health Center, serving in the same rural community that helped shape her into the woman she is today.",
       "Baylee is originally from Leland, Mississippi, and after earning her Bachelor of Science in Pharmaceutical Sciences and Doctor of Pharmacy degrees from the University of Tennessee Health Science Center, she knew her purpose was to return home and give back to her community.",
       "Delta Health Center has provided care to some of the most vulnerable communities in the Mississippi Delta, ensuring that individuals and families have access to the health services they deserve.",
-      "Through our pharmacy, we work to make medications affordable and accessible, while educating patients on safe and effective useâ€”because health care should never be out of reach.",
-      "For Baylee, being a pharmacist is more than a careerâ€”itâ€™s a calling. She is passionate about helping others, building trust within the community, and making a difference in the lives of her patients. She is committed to providing individualized services, while treating every patient with the compassion, respect, and attention they deserve.",
+      "Through our pharmacy, we work to make medications affordable and accessible, while educating patients on safe and effective use—because health care should never be out of reach.",
+      "For Baylee, being a pharmacist is more than a career—it’s a calling. She is passionate about helping others, building trust within the community, and making a difference in the lives of her patients. She is committed to providing individualized services, while treating every patient with the compassion, respect, and attention they deserve.",
       "Serving at Delta Health Center allows her to be part of something bigger: improving lives, closing gaps in health care, and giving hope to the place she will always call home.",
-      "Outside of pharmacy, Baylee enjoys spending time with family and friends. She comes from a big sports familyâ€”so you can usually find her cheering on a game or making memories with the people she loves."
+      "Outside of pharmacy, Baylee enjoys spending time with family and friends. She comes from a big sports family—so you can usually find her cheering on a game or making memories with the people she loves."
     ],
     workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
     education: [
       'Doctor of Pharmacy (Pharm.D.) - University of Tennessee Health Science Center',
       'Bachelor of Science in Pharmaceutical Sciences - University of Tennessee Health Science Center'
     ],
-    associations: []
+    associations: [
+      'American Pharmacists Association (APhA)'
+    ]
   },
   {
     id: 25,
@@ -576,7 +577,7 @@ export const providersData = [
     title: 'FNP | Family Medicine',
     certifications: 'APRN, FNP | Family Nurse Practitioner',
     specialty: 'Family Medicine',
-    image: '/images/Delta_Health_Center_Providers/Kimberly_Houzah_Provider.jpg',
+    image: '/images/Delta_Health_Center_Providers/Kimberly_Houzah_Provider_2.png',
     slug: '34',
     gender: 'Female',
     pronouns: 'She/Her',
@@ -596,8 +597,8 @@ export const providersData = [
   {
     id: 35,
     name: 'Yalinda Roach',
-    title: 'FNP | Family Medicine',
-    certifications: 'FNP | Family Nurse Practitioner',
+    title: 'FNP-C | Family Medicine',
+    certifications: 'FNP-C | Family Nurse Practitioner',
     specialty: 'Family Medicine',
     image: '/images/Delta_Health_Center_Providers/Yalinda_Roach_Provider.jpg',
     slug: '35',
@@ -605,8 +606,15 @@ export const providersData = [
     pronouns: 'She/Her',
     languages: 'English',
     bio: [
-      "Yalinda Roach is a Family Nurse Practitioner providing comprehensive primary care at Delta Health Center in Itta Bena. She has served patients across Mississippi in community health and hospital settings, caring for patients of all ages.",
-      "Yalinda focuses on preventive care, chronic disease management, and building lasting relationships with the patients and families she serves."
+      "Yalinda Roach, FNP-C is a certified Family Nurse Practitioner at Delta Health Center in Itta Bena, MS. She brings 25 years of nursing and healthcare experience, providing knowledgeable, compassionate care to patients and families across the Mississippi Delta. Her clinical background includes extensive experience in women's health, primary care, and the care of patients living with HIV/AIDS.",
+      "Yalinda's primary mission as a practitioner is to provide preventive services & to manage chronic conditions that plague rural communities across the Mississippi Delta. Collaborating with other professionals to help alleviate barriers to healthcare (like transportation, food, clothing, etc.) in underserved populations has always been her desire. She believes that assistance with simple problems can sometimes alleviate or prevent complex problems. Also empowering patients to become educated about their health care and disease processes is something that she strongly believes in."
+    ],
+    education: [
+      'Master of Science in Nursing - University of Mississippi Medical Center',
+      'Bachelor of Science in Nursing - Delta State University'
+    ],
+    associations: [
+      'Certified Family Nurse Practitioner - American Academy of Nurse Practitioners Certification Board (AANPCB)'
     ]
   },
   {
@@ -621,8 +629,13 @@ export const providersData = [
     pronouns: 'She/Her',
     languages: 'English',
     bio: [
-      "Dr. Sereka Walker, DNP, APRN, FNP-BC, is a board-certified Family Nurse Practitioner at Delta Health Center's Greenville South location. A Doctor of Nursing Practice, she provides comprehensive primary care for patients of all ages across the Mississippi Delta.",
+      "Dr. Sereka Walker, DNP, APRN, FNP-BC, is a board-certified Family Nurse Practitioner at Delta Health Center's Greenville South location. With more than 14 years of nursing experience, she provides comprehensive primary care for patients of all ages across the Mississippi Delta.",
       "Dr. Walker is dedicated to preventive care, chronic disease management, and patient education, helping individuals and families take an active role in their health."
+    ],
+    education: [
+      'Doctor of Nursing Practice - Walden University',
+      'Master of Science in Nursing - Mississippi University for Women',
+      'Bachelor of Science in Nursing - Mississippi University for Women'
     ]
   },
   {
