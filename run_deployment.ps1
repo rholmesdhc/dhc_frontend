@@ -1,3 +1,9 @@
+# Load NEXT_PUBLIC_* vars from .env.uat so client bundle uses UAT URLs (e.g., NEXT_PUBLIC_DONATE_URL)
+Get-Content .env.uat | ForEach-Object {
+    if ($_ -match '^(NEXT_PUBLIC_[A-Z0-9_]+)=(.*)$') {
+        [Environment]::SetEnvironmentVariable($matches[1], $matches[2].Trim(), 'Process')
+    }
+}
 npm run build
 if ($?) {
     docker build -f Dockerfile.uat -t dhc-frontend:latest .
