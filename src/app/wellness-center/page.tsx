@@ -74,12 +74,12 @@ export default function WellnessCenterPage() {
                 <div className={styles.teamMember}>
                   <img
                     src="/images/wellness-center/Tommy_Williams.png"
-                    alt="Personal Trainer Tommie Williams, MS, ISSA-CPT"
+                    alt="Tommie Williams, MS, ISSA-CPT, Personal Trainer"
                     className={styles.teamPhoto}
                   />
-                  <p className={styles.teamRole}>Personal Trainer</p>
                   <p className={styles.teamName}>Tommie Williams</p>
                   <p className={styles.teamCredentials}>MS, ISSA-CPT</p>
+                  <p className={styles.teamRole}>Personal Trainer</p>
                 </div>
               </div>
             </div>

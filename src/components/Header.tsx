@@ -8,6 +8,9 @@ const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const closeMenu = () => setIsMobileMenuOpen(false);
+  const donateUrl =
+    process.env.NEXT_PUBLIC_DONATE_URL ||
+    'https://dhcbackend-64ec00b04c-etchcucag6e8fkfa.z03.azurefd.net/donate/';
 
   return (
     <header className="glass-header" style={{ display: 'flex', flexDirection: 'column', paddingTop: 0, paddingBottom: 0 }}>
@@ -24,7 +27,7 @@ const Header = () => {
               <Link href="/find-a-provider" className={styles.topBarLink}>Find a Provider</Link>
               <a href="https://pxpportal.nextgen.com/deltahealthcenter-27679/portal/#/user/login" target="_blank" rel="noopener noreferrer" className={styles.topBarLink}>Patient Portal</a>
               <Link href="/patient-payment" className={styles.topBarLink}>Make a Payment</Link>
-              <a href="https://www.deltahealthcenter.org/donate-today-to-the-patient-assistance-fund/" target="_blank" rel="noopener noreferrer" className={styles.topBarDonate}>Donate</a>
+              <a href={donateUrl} target="_blank" rel="noopener noreferrer" className={styles.topBarDonate}>Donate</a>
             </nav>
             <div className={styles.langWrapper}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>

@@ -1,40 +1,29 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { Suspense } from 'react';
 import Link from 'next/link';
+import { useRouter, useSearchParams } from 'next/navigation';
 import styles from './Providers.module.css';
 
 import { providersData, specialties, getProviderLocation } from '../../data/providers';
 
-export default function FindAProvider() {
-  const [activeFilter, setActiveFilter] = useState('All');
+function FindAProviderContent() {
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const specialtyParam = searchParams.get('specialty');
+  const activeFilter =
+    specialtyParam && specialties.includes(specialtyParam) ? specialtyParam : 'All';
 
-  useEffect(() => {
-    // Only run on client side
-    if (typeof window !== 'undefined') {
-      const handlePopState = () => {
-        const params = new URLSearchParams(window.location.search);
-        const specialty = params.get('specialty');
-        if (specialty && specialties.includes(specialty)) {
-          setActiveFilter(specialty);
-        } else {
-          setActiveFilter('All');
-        }
-      };
-
-      // Set initial state
-      handlePopState();
-
-      // Listen for history changes
-      window.addEventListener('popstate', handlePopState);
-      return () => window.removeEventListener('popstate', handlePopState);
+  const handleFilterClick = (spec: string) => {
+    if (spec === 'All') {
+      router.replace('/find-a-provider', { scroll: false });
+    } else {
+      router.replace(`/find-a-provider?specialty=${encodeURIComponent(spec)}`, { scroll: false });
     }
-  }, []);
+  };
 
-  console.log("Rendering FindAProvider, activeFilter:", activeFilter);
-
-  const filteredProviders = activeFilter === 'All' 
-    ? providersData 
+  const filteredProviders = activeFilter === 'All'
+    ? providersData
     : providersData.filter(p => p.specialty.includes(activeFilter));
 
   return (
@@ -54,24 +43,14 @@ export default function FindAProvider() {
       {/* Filter Row */}
       <section className={styles.filterSection}>
         <div className="container">
-          <div className={styles.filterBar}>
+          <div className={styles.filterBar} role="group" aria-label="Filter providers by specialty">
             {specialties.map(spec => (
-              <button 
+              <button
                 key={spec}
                 type="button"
+                aria-pressed={activeFilter === spec}
                 className={`${styles.filterBtn} ${activeFilter === spec ? styles.active : ''}`}
-                onClick={(e) => {
-                  e.preventDefault();
-                  console.log("Button clicked:", spec);
-                  setActiveFilter(spec);
-                  const newUrl = new URL(window.location.href);
-                  if (spec === 'All') {
-                    newUrl.searchParams.delete('specialty');
-                  } else {
-                    newUrl.searchParams.set('specialty', spec);
-                  }
-                  window.history.pushState({}, '', newUrl);
-                }}
+                onClick={() => handleFilterClick(spec)}
               >
                 {spec}
               </button>
@@ -123,7 +102,7 @@ export default function FindAProvider() {
                       </p>
                     ) : null;
                   })()}
-                  
+
                   <div className={styles.cardButtons}>
                     <Link href={`/find-a-provider/${provider.id}`} className={styles.btnViewProfile}>
                       View Profile
@@ -139,5 +118,13 @@ export default function FindAProvider() {
         </div>
       </section>
     </main>
+  );
+}
+
+export default function FindAProvider() {
+  return (
+    <Suspense fallback={<main className={styles.pageWrapper} />}>
+      <FindAProviderContent />
+    </Suspense>
   );
 }
