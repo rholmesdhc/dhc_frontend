@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import styles from './Donate.module.css';
 
 export const metadata = {
@@ -8,14 +9,6 @@ export const metadata = {
 };
 
 export default function DonatePage() {
-  const wpBase = (
-    process.env.NEXT_PUBLIC_DONATE_WP_BASE_URL ||
-    'https://dhcbackend-64ec00b04c-etchcucag6e8fkfa.z03.azurefd.net'
-  ).replace(/\/$/, '');
-
-  const foodIsMedicineUrl = `${wpBase}/food-is-medicine/`;
-  const patientAssistanceUrl = `${wpBase}/donate-today-to-the-patient-assistance-fund/`;
-
   return (
     <main className={styles.pageWrapper}>
       <div className="container">
@@ -33,18 +26,13 @@ export default function DonatePage() {
 
         <div className={styles.fundsGrid}>
           <article className={styles.fundCard}>
-            <a
-              href={foodIsMedicineUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.cardImageLink}
-            >
+            <Link href="/food-is-medicine" className={styles.cardImageLink}>
               <img
                 src="/images/donate/food-is-medicine-card.jpg"
                 alt="Delta GREENS Food is Medicine Project"
                 className={styles.cardImage}
               />
-            </a>
+            </Link>
             <div className={styles.cardBody}>
               <p className={styles.cardTag}>Delta GREENS &middot; New</p>
               <h3 className={styles.cardTitleGreen}>Food is Medicine Fund</h3>
@@ -52,30 +40,20 @@ export default function DonatePage() {
                 Bring fresh, healthy food and nutrition support to patients and families across the
                 Mississippi Delta. <strong>$25 will pay for a week of fresh produce.</strong>
               </p>
-              <a
-                href={foodIsMedicineUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.btnGreen}
-              >
+              <Link href="/food-is-medicine" className={styles.btnGreen}>
                 Give to Food is Medicine
-              </a>
+              </Link>
             </div>
           </article>
 
           <article className={styles.fundCard}>
-            <a
-              href={patientAssistanceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.cardImageLink}
-            >
+            <Link href="/donate-today-to-the-patient-assistance-fund" className={styles.cardImageLink}>
               <img
                 src="/images/donate/patient-assistance-card.jpg"
                 alt="A Delta Health Center provider talking with a patient"
                 className={styles.cardImage}
               />
-            </a>
+            </Link>
             <div className={styles.cardBody}>
               <p className={styles.cardTag}>Ongoing need</p>
               <h3 className={styles.cardTitleNavy}>Patient Assistance Fund</h3>
@@ -83,14 +61,9 @@ export default function DonatePage() {
                 Help patients facing financial hardship get the medical care, medications, and
                 services they need, close to home.
               </p>
-              <a
-                href={patientAssistanceUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.btnNavy}
-              >
+              <Link href="/donate-today-to-the-patient-assistance-fund" className={styles.btnNavy}>
                 Give to Patient Assistance
-              </a>
+              </Link>
             </div>
           </article>
         </div>
