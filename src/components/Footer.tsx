@@ -48,11 +48,6 @@ const Footer = () => {
             <div className={styles.col1}>
               <ul className={styles.quickLinks}>
                 <li>
-                  <Link href="/request-appointment">
-                    <span className={styles.chevron}>&rsaquo;</span> Request an appointment
-                  </Link>
-                </li>
-                <li>
                   <Link href="/our-locations">
                     <span className={styles.chevron}>&rsaquo;</span> See all locations
                   </Link>
@@ -63,8 +58,8 @@ const Footer = () => {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/family-medical-care">
-                    <span className={styles.chevron}>&rsaquo;</span> Browse medical services
+                  <Link href="/patient-rights-and-responsibilities#file-complaint">
+                    <span className={styles.chevron}>&rsaquo;</span> File a Complaint / Grievance
                   </Link>
                 </li>
               </ul>

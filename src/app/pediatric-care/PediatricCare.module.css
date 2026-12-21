@@ -66,19 +66,17 @@
 /* Infant Cutout Graphic area */
 .topSection {
   text-align: center;
-  margin-top: 40px;
+  margin-top: 24px;
   position: relative;
-  overflow: hidden; /* Added to contain the cropped image */
 }
 
 .heroCutout {
-  max-width: 750px;
+  max-width: 480px;
   width: 100%;
   height: auto;
   display: inline-block;
   vertical-align: bottom;
-  margin-top: -120px; /* Shift the image up to crop the top */
-  margin-bottom: -20px; /* Adjust bottom slightly if needed */
+  margin: 0 auto 8px;
 }
 
 /* Dashed Blue Divider */

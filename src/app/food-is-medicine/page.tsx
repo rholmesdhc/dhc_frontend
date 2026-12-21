@@ -14,7 +14,7 @@ export default function FoodIsMedicinePage() {
     'https://dhcbackend-64ec00b04c-etchcucag6e8fkfa.z03.azurefd.net'
   ).replace(/\/$/, '');
 
-  const giveFormUrl = `${wpBase}/donations/food-is-medicine-fund/`;
+  const giveFormUrl = `${wpBase}/donations/food-is-medicine-fund-2/`;
 
   return (
     <main className={styles.pageWrapper}>

@@ -14,7 +14,7 @@ export default function PatientAssistanceFundPage() {
     'https://dhcbackend-64ec00b04c-etchcucag6e8fkfa.z03.azurefd.net'
   ).replace(/\/$/, '');
 
-  const giveFormUrl = `${wpBase}/donations/donate-today-to-the-patient-assistance-fund-2/`;
+  const giveFormUrl = `${wpBase}/donations/donate-today-to-the-patient-assistance-fund/`;
 
   return (
     <main className={styles.pageWrapper}>

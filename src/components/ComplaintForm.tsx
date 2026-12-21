@@ -75,17 +75,9 @@ export default function ComplaintForm() {
         <div>
           <h2 className={styles.heading}>File a Patient Grievance or Compliance Complaint</h2>
           <p className={styles.intro}>
-            If you have a concern regarding your care, privacy rights, or nondiscrimination protections, you may submit a report online below—including anonymously—or download the printable Patient Grievance Form. You will not be penalized or retaliated against for filing a complaint.
+            If you have a concern regarding your care, privacy rights, or nondiscrimination protections, you may submit a report online below, including anonymously. You will not be penalized or retaliated against for filing a complaint.
           </p>
         </div>
-        <a
-          href="/documents/DHC-Patient-Grievance-Form.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.pdfBtn}
-        >
-          Download Patient Grievance Form (PDF)
-        </a>
       </div>
 
       <div className={styles.officerBox}>

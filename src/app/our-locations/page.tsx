@@ -12,7 +12,7 @@ export default function OurLocations() {
     'Dental Care',
     'Pediatric Care',
     'Behavioral Health',
-    'Womens Health'
+    'Women\'s Health'
   ];
 
   return (
@@ -321,9 +321,7 @@ export default function OurLocations() {
             <div className={styles.servicesBlock}>
               <h3 className={styles.servicesTitle}>Medical Services Provided</h3>
               <ul className={styles.servicesList}>
-                {services.map((service, index) => (
-                  <li key={index}>{service}</li>
-                ))}
+                <li>Family Medical Care</li>
                 <li>Pharmacy (Pick-up Only)</li>
               </ul>
             </div>
