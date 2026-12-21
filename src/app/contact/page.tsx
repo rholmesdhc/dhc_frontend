@@ -53,12 +53,22 @@ export default function ContactPage() {
     <main className={styles.container}>
       <h1 className={styles.title}>Contact Us</h1>
       <p className={styles.subtitle}>
-        Have a question or need to reach our administrative office? Fill out the form below, and we will get back to you shortly. For appointments, please call us directly.
+        Have a question or need to reach our administrative office? Fill out the form below, and we will get back to you shortly. For appointments, please call us directly at (662) 741-8800.
       </p>
 
       {submitted ? (
         <div className={styles.successMessage}>
-          Thank you! Your message has been sent successfully. One of our team members will respond to you shortly.
+          <p style={{ margin: '0 0 12px' }}>
+            Thank you! Your message has been sent successfully. One of our team members will respond to you shortly.
+          </p>
+          <button
+            type="button"
+            onClick={() => setSubmitted(false)}
+            className={styles.submitBtn}
+            style={{ width: 'auto', padding: '10px 20px', fontSize: '0.95rem' }}
+          >
+            Send Another Message
+          </button>
         </div>
       ) : (
         <form className={styles.formCard} onSubmit={handleSubmit}>
@@ -68,7 +78,7 @@ export default function ContactPage() {
             </div>
           )}
           <div className={styles.formGroup}>
-            <label htmlFor="name" className={styles.label}>Full Name</label>
+            <label htmlFor="name" className={styles.label}>Full Name *</label>
             <input 
               type="text" 
               id="name" 
@@ -81,7 +91,7 @@ export default function ContactPage() {
           </div>
 
           <div className={styles.formGroup}>
-            <label htmlFor="email" className={styles.label}>Email Address</label>
+            <label htmlFor="email" className={styles.label}>Email Address *</label>
             <input 
               type="email" 
               id="email" 
@@ -122,7 +132,7 @@ export default function ContactPage() {
           </div>
 
           <div className={styles.formGroup}>
-            <label htmlFor="message" className={styles.label}>Your Message</label>
+            <label htmlFor="message" className={styles.label}>Your Message *</label>
             <textarea 
               id="message" 
               name="message" 
@@ -132,6 +142,10 @@ export default function ContactPage() {
               required 
             />
           </div>
+
+          <p style={{ fontSize: '0.85rem', color: '#5a6a85', marginBottom: '18px', lineHeight: 1.4 }}>
+            Please do not include sensitive personal medical information (such as diagnoses, Social Security numbers, or medical record numbers) in this form. For medical emergencies, call 911.
+          </p>
 
           <button type="submit" className={styles.submitBtn} disabled={submitting}>
             {submitting ? 'Sending...' : 'Send Message'}

@@ -72,6 +72,13 @@ export default function PediatricCarePage() {
                 <li>Management of Acute & Chronic Health Conditions</li>
               </ul>
             </div>
+
+            <Link
+              href="/find-a-provider?specialty=Pediatrics"
+              style={{ display: 'inline-block', color: '#0a1f59', fontFamily: "'Outfit', sans-serif", fontWeight: 800, textDecoration: 'underline', textTransform: 'uppercase', marginTop: '36px', fontSize: '1.1rem' }}
+            >
+              CLICK HERE TO MEET OUR PEDIATRIC PROVIDERS
+            </Link>
           </div>
 
           <ProgramContactSidebar 

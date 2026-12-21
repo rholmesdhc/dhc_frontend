@@ -59,22 +59,36 @@ export default function PatientPayment() {
               <ul className={styles.list}>
                 <li className={styles.listItem}>
                   <span className={styles.bulletIcon}>•</span>
-                  <div>Most recent consecutive pay stubs (one month's worth)</div>
+                  <div>Current pay stubs</div>
                 </li>
                 <li className={styles.listItem}>
                   <span className={styles.bulletIcon}>•</span>
-                  <div>W-2 forms or highly recent tax returns</div>
+                  <div>Tax forms (W-2 or 1099) or most recent profit and loss statement (if self-employed)</div>
                 </li>
                 <li className={styles.listItem}>
                   <span className={styles.bulletIcon}>•</span>
-                  <div>Unemployment, disability, or Social Security benefits statements</div>
+                  <div>Letter from your employer</div>
+                </li>
+                <li className={styles.listItem}>
+                  <span className={styles.bulletIcon}>•</span>
+                  <div>Unemployment, disability, Social Security, child support, alimony, or public assistance statements</div>
                 </li>
               </ul>
 
-              <a href="/documents/Board-Report-Sliding-Fee-Scale-Update-Approved-01262023.pdf" className={styles.pdfLink}>
-                <span className={styles.pdfIcon}>📄</span>
-                Download complete Sliding Fee Scale application details (PDF)
-              </a>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '16px' }}>
+                <a href="/documents/DHC-Patient-Registration-Form-English-2026.pdf" target="_blank" rel="noopener noreferrer" className={styles.pdfLink}>
+                  <span className={styles.pdfIcon}>📄</span>
+                  2026 Patient Registration &amp; Sliding Fee Discount Application – English (PDF)
+                </a>
+                <a href="/documents/DHC-Patient-Registration-Form-Spanish-2026.pdf" target="_blank" rel="noopener noreferrer" className={styles.pdfLink}>
+                  <span className={styles.pdfIcon}>📄</span>
+                  Solicitud de Registro y Descuento de Tarifa Móvil 2026 – Español (PDF)
+                </a>
+                <a href="/documents/Board-Report-Sliding-Fee-Scale-Update-Approved-01262023.pdf" target="_blank" rel="noopener noreferrer" className={styles.pdfLink}>
+                  <span className={styles.pdfIcon}>📄</span>
+                  Sliding Fee Scale Program Policy Details (PDF)
+                </a>
+              </div>
             </div>
           </div>
 

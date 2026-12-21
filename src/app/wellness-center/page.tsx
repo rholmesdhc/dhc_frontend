@@ -22,8 +22,6 @@ export default function WellnessCenterPage() {
             <p className={styles.heroSubtitle}>
               Empowering you to live a healthier, longer, and more vibrant life through holistic care and active lifestyle management.
             </p>
-            <br />
-            <p className={styles.heroSubtitle}>Wellness Center Director - Ryan Matthews, MS, EdS, NASM-CPT</p>
           </div>
         </section>
       </div>
@@ -76,12 +74,12 @@ export default function WellnessCenterPage() {
                 <div className={styles.teamMember}>
                   <img
                     src="/images/wellness-center/Tommy_Williams.png"
-                    alt="Tommie Williams, MS, ISSA-CPT, Trainer"
+                    alt="Personal Trainer Tommie Williams, MS, ISSA-CPT"
                     className={styles.teamPhoto}
                   />
+                  <p className={styles.teamRole}>Personal Trainer</p>
                   <p className={styles.teamName}>Tommie Williams</p>
                   <p className={styles.teamCredentials}>MS, ISSA-CPT</p>
-                  <p className={styles.teamRole}>Trainer</p>
                 </div>
               </div>
             </div>
@@ -91,6 +89,7 @@ export default function WellnessCenterPage() {
               description="To learn more about our fitness programs, membership options, and wellness classes, please contact our team directly."
               phoneDisplay="662-741-8916"
               phoneHref="tel:6627418916"
+              faxDisplay="662-741-3018"
               customLocations={[
                 {
                   name: "Location & Hours",

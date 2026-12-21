@@ -1,192 +1,198 @@
 .footer {
-  background-color: #fcfcfd;
-  padding: 80px 0 0 0;
-  color: var(--color-text-main);
   font-family: 'Inter', sans-serif;
-  border-top: 1px solid rgba(0,0,0,0.05);
+  color: #ffffff;
 }
 
-.grid {
+/* Main dark section inspired by Iowa Health Care footer */
+.mainSection {
+  background-color: #0b192c;
+  padding: 56px 0 48px;
+}
+
+.topRow {
   display: grid;
-  grid-template-columns: 1.2fr 1fr 1fr;
-  gap: 40px;
-  margin-bottom: 48px;
+  grid-template-columns: 1.25fr 2fr 1fr;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 32px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-.careerImageLink {
-  display: block;
-  overflow: hidden;
-  border-radius: 8px;
-  transition: transform var(--transition-fast);
-}
-
-.contactBtnWrapper {
-  margin-top: 24px;
-}
-
-.contactFormBtn {
-  display: inline-block;
-  background-color: var(--color-primary);
-  color: #fff;
-  padding: 10px 20px;
-  border-radius: 30px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 48, 135, 0.15);
-}
-
-.contactFormBtn:hover {
-  background-color: var(--color-secondary);
-  color: #fff;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(67, 181, 129, 0.25);
-}
-
-.afterHours {
-  margin-top: 24px;
-  padding-top: 16px;
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
-  max-width: 320px;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  color: var(--color-text-muted);
-}
-
-.afterHoursHeading {
-  font-weight: 700;
-  color: var(--color-primary);
-  margin: 0 0 2px;
-  font-size: 0.9rem;
-}
-
-.afterHoursText {
-  margin: 0 0 4px;
-  color: var(--color-text-main);
-  font-weight: 600;
-}
-
-.afterHoursEmergency {
-  margin: 0;
-  font-size: 0.85rem;
-}
-
-.afterHoursPhone {
-  color: var(--color-primary);
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.afterHoursPhone:hover {
-  text-decoration: underline;
-}
-
-.afterHoursDivider {
-  height: 1px;
-  background: rgba(0, 0, 0, 0.06);
-  margin: 10px 0;
-}
-
-.careerImageLink:hover {
-  transform: scale(1.03);
-}
-
-.careerInfo {
-  margin-top: 12px;
-  font-family: 'Inter', sans-serif;
-  text-align: center;
-}
-
-.careerName {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--color-text-main);
-}
-
-.careerTitle {
-  font-size: 0.9rem;
-  color: var(--color-text-muted);
-  margin-top: 2px;
+.logoWrap {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  width: fit-content;
 }
 
 .logo {
-  max-width: 220px;
-  margin-bottom: 24px;
+  max-width: 185px;
+  height: auto;
+  display: block;
 }
 
-.desc {
-  font-size: 1rem;
-  line-height: 1.6;
-  margin-bottom: 32px;
-  color: var(--color-text-muted);
-  max-width: 320px;
-  font-weight: 500;
-}
-
-.socialTitle {
-  font-size: 1.25rem;
-  font-family: 'Outfit', serif;
-  color: var(--color-text-main);
-  margin-bottom: 16px;
-  font-weight: 700;
+.headerTagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.01em;
 }
 
 .socialIcons {
   display: flex;
-  gap: 16px;
+  justify-content: flex-end;
+  gap: 12px;
 }
 
 .socialIcons a {
-  color: var(--color-text-main);
-  transition: color var(--transition-fast), transform var(--transition-fast);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid #f2b705;
+  color: #ffffff;
   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .socialIcons a:hover {
-  color: var(--color-primary);
+  background-color: #f2b705;
+  color: #0b192c;
   transform: translateY(-2px);
 }
 
-.colTitle {
-  font-size: 1.5rem;
-  font-family: 'Outfit', serif;
-  color: var(--color-primary);
-  margin-bottom: 24px;
+/* 4-column grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr 1fr;
+  gap: 36px;
+}
+
+.quickLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quickLinks a {
+  color: #f2b705;
+  font-size: 0.98rem;
   font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.quickLinks a:hover {
+  color: #ffd54f;
+  transform: translateX(3px);
+}
+
+.chevron {
+  font-size: 1.25rem;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.mainPhone {
+  margin: 0 0 18px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.mainPhone a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.mainPhone a:hover {
+  color: #f2b705;
+  text-decoration: underline;
+}
+
+.afterHours {
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.afterHoursHeading {
+  font-weight: 700;
+  color: #f2b705;
+  margin: 0 0 2px;
+  font-size: 0.82rem;
+}
+
+.afterHoursText {
+  margin: 0;
+}
+
+.afterHoursPhone {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.afterHoursPhone:hover {
+  color: #f2b705;
+}
+
+.colTitle {
+  font-family: 'Lora', 'Outfit', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 18px;
 }
 
 .linkList {
   list-style: none;
   padding: 0;
+  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 11px;
 }
 
 .linkList a {
-  color: var(--color-text-muted);
-  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.94rem;
+  font-weight: 400;
   text-decoration: none;
-  transition: color var(--transition-fast);
-  font-weight: 500;
+  transition: color 0.2s ease;
 }
 
 .linkList a:hover {
-  color: var(--color-primary);
+  color: #f2b705;
+  text-decoration: underline;
 }
 
+/* FQHC Badges white strip */
 .badgesSection {
+  background-color: #ffffff;
   border-top: 1px solid rgba(0, 0, 0, 0.08);
-  padding: 36px 0 48px;
+  padding: 32px 0 36px;
   text-align: center;
 }
 
 .badgesTitle {
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   font-family: 'Outfit', serif;
   color: var(--color-primary);
-  margin-bottom: 24px;
+  margin: 0 0 20px;
   font-weight: 700;
 }
 
@@ -199,32 +205,76 @@
 }
 
 .badgeImage {
-  width: 125px;
-  height: 108px;
+  width: 120px;
+  height: 102px;
   object-fit: contain;
-  transition: transform var(--transition-fast);
+  transition: transform 0.2s ease;
 }
 
 .badgeImage:hover {
   transform: scale(1.05);
 }
 
+/* Bottom legal & copyright bar */
 .bottomBar {
-  background-color: var(--color-primary);
-  color: #fff;
-  padding: 20px 0;
-  text-align: center;
-  font-size: 0.95rem;
-  font-weight: 400;
+  background-color: #071120;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 22px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.86rem;
+}
+
+.legalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 10px;
+}
+
+.legalLinks a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.legalLinks a:hover {
+  color: #f2b705;
+  text-decoration: underline;
+}
+
+.copyright {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.82rem;
 }
 
 @media (max-width: 992px) {
+  .topRow {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .socialIcons {
+    justify-content: flex-start;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
   .grid {
     grid-template-columns: 1fr;
-    gap: 40px;
   }
+
   .badgesGrid {
-    justify-content: center;
     gap: 16px;
+  }
+
+  .badgeImage {
+    width: 96px;
+    height: 82px;
   }
 }

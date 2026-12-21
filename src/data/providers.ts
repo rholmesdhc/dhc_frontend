@@ -115,8 +115,8 @@ export const providersData = [
     id: 5,
     name: 'Dr. Frank Brown',
     title: 'MD | Internal Medicine',
-    certifications: 'Board Certified | Internal Medicine',
-    specialty: 'Internal Medicine',
+    certifications: 'MD Internal Medicine',
+    specialty: 'MD Internal Medicine',
     image: '/images/Delta_Health_Center_Providers/Frank_Brown_Provider_2.png',
     slug: '5',
     gender: 'Male',
@@ -128,12 +128,10 @@ export const providersData = [
     ],
     workdays: 'Monday, Tuesday, Wednesday, Thursday, Friday',
     education: [
-      'Doctor of Medicine',
-      'Board Certification in Internal Medicine'
+      'Residency in Internal Medicine - Wright State University, Dayton, OH (1987)',
+      'Doctor of Medicine (MD) - University of Wisconsin-Madison (1984)'
     ],
-    associations: [
-      'American Board of Internal Medicine'
-    ]
+    associations: []
   },
   /* {
     id: 31,
@@ -572,29 +570,6 @@ export const providersData = [
     ]
   },
   {
-    id: 34,
-    name: 'Kimberly Houzah',
-    title: 'FNP | Family Medicine',
-    certifications: 'APRN, FNP | Family Nurse Practitioner',
-    specialty: 'Family Medicine',
-    image: '/images/Delta_Health_Center_Providers/Kimberly_Houzah_Provider_2.png',
-    slug: '34',
-    gender: 'Female',
-    pronouns: 'She/Her',
-    languages: 'English',
-    bio: [
-      "Kimberly Houzah is a Family Nurse Practitioner providing primary and urgent care at Delta Health Center in Rolling Fork. She brings years of healthcare experience spanning acute care, chronic disease management, and multi-specialty surgical services, with nursing and nurse practitioner roles at Mississippi Baptist Health Systems, MainStreet Family Care, Regional One Health, and Emory University Hospital.",
-      "Kimberly is committed to delivering culturally competent, holistic, high-quality care that meets the needs of patients and families in the rural Delta."
-    ],
-    education: [
-      'Master of Science, Family Nurse Practitioner - University of Memphis',
-      'Bachelor of Science in Nursing - Alcorn State University'
-    ],
-    associations: [
-      'American Association of Nurse Practitioners'
-    ]
-  },
-  {
     id: 35,
     name: 'Yalinda Roach',
     title: 'FNP-C | Family Medicine',
@@ -673,7 +648,7 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
     case 4: // Dr. Dominick Trinca
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
     case 5: // Dr. Frank Brown
-      return { name: 'Hollandale', anchor: 'hollandale' };
+      return { name: 'Rolling Fork', anchor: 'rollingfork' };
     case 12: // Dr. Nadia Bethley
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
     case 30: // Dr. Marquinet Hence
@@ -710,8 +685,6 @@ export function getProviderLocation(id: number): { name: string; anchor: string 
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
     case 33: // LaSheena Armstrong
       return { name: 'Mound Bayou', anchor: 'moundbayou' };
-    case 34: // Kimberly Houzah
-      return { name: 'Rolling Fork', anchor: 'rollingfork' };
     case 35: // Yalinda Roach
       return { name: 'Itta Bena', anchor: 'ittabena' };
     case 36: // Sereka Walker

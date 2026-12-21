@@ -92,10 +92,11 @@ export default function PatientRegistration() {
       {/* Patient Registration Forms */}
       <section className={styles.formsSection} id="registration-forms" aria-labelledby="registration-forms-title">
         <div className="container">
-          <h2 id="registration-forms-title" className={styles.formsTitle}>Patient Registration Forms</h2>
+          <h2 id="registration-forms-title" className={styles.formsTitle}>Patient Registration &amp; Sliding Fee Discount Forms</h2>
           <p className={styles.formsIntro}>
-            Save time at your visit by downloading, printing, and completing your registration form before you arrive.
-            Please bring the completed form, your photo ID, and your insurance card to your appointment.
+            Save time at your visit by downloading, printing, and completing your 2026 registration packet before you arrive.
+            Each packet includes Patient Registration, the 2026 Sliding Fee Discount Application, Notice of Privacy Practices, and Patient Bill of Rights.
+            Please bring the completed form, your photo ID, proof of income (if applying for the sliding fee discount), and your insurance card to your appointment.
           </p>
           <div className={styles.formsGrid}>
             <a
@@ -108,7 +109,7 @@ export default function PatientRegistration() {
             >
               <span className={styles.formIcon} aria-hidden="true">PDF</span>
               <span className={styles.formText}>
-                <span className={styles.formName}>Patient Registration Form (English)</span>
+                <span className={styles.formName}>Patient Registration &amp; Sliding Fee Packet (English)</span>
                 <span className={styles.formMeta}>2026 Edition · PDF</span>
               </span>
               <span className={styles.formAction}>Download →</span>
@@ -124,7 +125,7 @@ export default function PatientRegistration() {
             >
               <span className={styles.formIcon} aria-hidden="true">PDF</span>
               <span className={styles.formText}>
-                <span className={styles.formName}>Formulario de Registro del Paciente (Español)</span>
+                <span className={styles.formName}>Registro del Paciente y Descuento de Tarifa Móvil (Español)</span>
                 <span className={styles.formMeta}>Edición 2026 · PDF</span>
               </span>
               <span className={styles.formAction}>Descargar →</span>

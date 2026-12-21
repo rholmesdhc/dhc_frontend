@@ -89,22 +89,38 @@ export default function PrivacyPolicy() {
               We reserve the right to change this notice. We reserve the right to make the revised or changed notice effective for medical information we already have about you as well as any information we receive in the future. We will post a copy of the current notice in our healthcare clinics and on our website.
             </p>
 
+            <h2 className={styles.sectionTitle} id="website-privacy">Website Privacy Policy</h2>
+            <p className={styles.paragraph}>
+              Delta Health Center, Inc. respects the privacy of visitors to our website. Information you voluntarily submit through online forms (such as Contact Us, Career Applications, or Patient Grievance submissions) is used solely to respond to your inquiry or address your request. We do not sell, rent, or trade your personal information to third parties.
+            </p>
+            <p className={styles.paragraph}>
+              Our website uses standard analytics (such as Google Analytics) to understand general site traffic and improve user experience; these tools collect aggregated, non-identifying usage data. Please avoid entering sensitive Protected Health Information (PHI) into general website contact forms—use our secure NextGen Patient Portal or call your clinic directly for clinical matters. Links to external sites (such as Phreesia, NextGen Patient Portal, or Microsoft Forms) are governed by those providers&apos; privacy practices.
+            </p>
+
+            <h2 className={styles.sectionTitle} id="nondiscrimination">Notice of Non-Discrimination</h2>
+            <p className={styles.paragraph}>
+              Delta Health Center, Inc. complies with applicable Federal civil rights laws and does not discriminate on the basis of race, color, national origin, age, disability, or sex (consistent with Section 1557 of the Affordable Care Act). Delta Health Center does not exclude people or treat them differently because of race, color, national origin, age, disability, sex, religion, sexual orientation, gender identity, or ability to pay.
+            </p>
+            <p className={styles.paragraph}>
+              Delta Health Center provides free aids and services to people with disabilities to communicate effectively with us (such as qualified sign language interpreters and written information in alternative formats) and free language assistance services (such as qualified interpreters and information written in other languages) to people whose primary language is not English. If you need these services, please call <a href="tel:6627418800" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>(662) 741-8800</a>.
+            </p>
+
             <div className={styles.contactBox}>
-              <h3>Complaints & Privacy Inquiries</h3>
+              <h3>Compliance, Privacy &amp; Nondiscrimination Complaints</h3>
               <p>
-                If you believe your privacy rights have been violated, you may file a complaint with Delta Health Center or with the Secretary of the Department of Health and Human Services. All complaints must be submitted in writing. You will not be penalized for filing a complaint.
+                If you believe your privacy or civil rights have been violated, you may file a complaint with Delta Health Center&apos;s Chief Compliance Officer or with the U.S. Department of Health and Human Services, Office for Civil Rights. You will not be penalized or retaliated against for filing a complaint.
               </p>
               <p style={{ marginTop: '16px' }}>
-                <strong>Delta Health Center Privacy Officer</strong>
+                <strong>Dr. Marketta Blue</strong> — Chief Medical Officer &amp; Chief Compliance Officer
               </p>
               <p>
-                702 Martin Luther King Road, Mound Bayou, MS 38762
+                Delta Health Center, Inc. · 702 Martin Luther King Road, Mound Bayou, MS 38762
               </p>
               <p>
                 <strong>Phone:</strong> <a href="tel:6627418800" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>(662) 741-8800</a>
               </p>
               <p>
-                <strong>Contact Form:</strong> You may also submit inquiries via our <Link href="/contact" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'underline' }}>Contact Form</Link>.
+                <strong>Online / Anonymous Reporting:</strong> Submit a grievance or anonymous compliance report on our <Link href="/patient-rights-and-responsibilities#file-complaint" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'underline' }}>Patient Grievance &amp; Compliance Reporting Form</Link>, or download the <a href="/documents/DHC-Patient-Grievance-Form.pdf" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'underline' }}>Patient Grievance Form (PDF)</a>.
               </p>
             </div>
           </div>

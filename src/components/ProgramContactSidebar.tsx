@@ -6,6 +6,7 @@ interface ProgramContactSidebarProps {
   description?: React.ReactNode;
   phoneDisplay?: string;
   phoneHref?: string;
+  faxDisplay?: string;
   customLocations?: Array<{
     name: string;
     address: React.ReactNode;
@@ -19,6 +20,7 @@ export default function ProgramContactSidebar({
   description = "Ready to take control of your health? Schedule a comprehensive wellness consultation with our team today. We will assess your current health status and work with you to create a personalized action plan.",
   phoneDisplay = "(662) 741-8800",
   phoneHref = "tel:6627418800",
+  faxDisplay,
   customLocations,
   hideLocationHours = false
 }: ProgramContactSidebarProps) {
@@ -28,6 +30,11 @@ export default function ProgramContactSidebar({
         <h3>{title}</h3>
         <p>{description}</p>
         <a href={phoneHref} className={styles.callBtn}>Call {phoneDisplay}</a>
+        {faxDisplay && (
+          <p style={{ marginTop: '12px', marginBottom: 0, fontSize: '0.95rem' }}>
+            <strong>Fax:</strong> {faxDisplay}
+          </p>
+        )}
       </div>
 
       {!hideLocationHours && (

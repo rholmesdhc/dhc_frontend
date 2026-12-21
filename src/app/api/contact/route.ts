@@ -53,10 +53,17 @@ export async function POST(request: Request) {
     // Create transporter
     const transporter = nodemailer.createTransport(transportConfig);
 
+    const safe = (v: string) =>
+      String(v || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+
     // Setup email data
     const mailOptions = {
       from: `"DHC Contact Form" <${user || 'no-reply@deltahealthcenter.org'}>`,
       to,
+      replyTo: email,
       subject: `New DHC Website Contact Submission: ${subject}`,
       text: `
 Name: ${name}
@@ -73,24 +80,24 @@ ${message}
           <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
             <tr>
               <td style="padding: 8px 0; font-weight: bold; width: 150px;">Name:</td>
-              <td style="padding: 8px 0;">${name}</td>
+              <td style="padding: 8px 0;">${safe(name)}</td>
             </tr>
             <tr>
               <td style="padding: 8px 0; font-weight: bold;">Email Address:</td>
-              <td style="padding: 8px 0;"><a href="mailto:${email}">${email}</a></td>
+              <td style="padding: 8px 0;"><a href="mailto:${safe(email)}">${safe(email)}</a></td>
             </tr>
             <tr>
               <td style="padding: 8px 0; font-weight: bold;">Phone Number:</td>
-              <td style="padding: 8px 0;">${phone || 'N/A'}</td>
+              <td style="padding: 8px 0;">${safe(phone) || 'N/A'}</td>
             </tr>
             <tr>
               <td style="padding: 8px 0; font-weight: bold;">Inquiry Subject:</td>
-              <td style="padding: 8px 0; font-weight: bold; color: #333;">${subject}</td>
+              <td style="padding: 8px 0; font-weight: bold; color: #333;">${safe(subject)}</td>
             </tr>
           </table>
           <div style="margin-top: 20px; padding: 15px; background-color: #f9f9f9; border-left: 4px solid #007791; border-radius: 4px;">
             <h4 style="margin-top: 0; color: #333;">Message:</h4>
-            <p style="white-space: pre-wrap; line-height: 1.5; color: #555; margin-bottom: 0;">${message}</p>
+            <p style="white-space: pre-wrap; line-height: 1.5; color: #555; margin-bottom: 0;">${safe(message)}</p>
           </div>
           <p style="font-size: 11px; color: #999; margin-top: 30px; border-top: 1px solid #eee; padding-top: 10px;">
             This contact request was submitted via the Delta Health Center website Contact Form.
@@ -99,8 +106,8 @@ ${message}
       `
     };
 
-    // Send mail if configured, otherwise log it
-    if (user && pass) {
+    // Send mail if configured (credentials or Port 25 MX relay), otherwise log it
+    if ((user && pass) || (process.env.M365_SMTP_HOST && port === 25)) {
       await transporter.sendMail(mailOptions);
       return NextResponse.json({ success: true, message: 'Email sent successfully' });
     } else {

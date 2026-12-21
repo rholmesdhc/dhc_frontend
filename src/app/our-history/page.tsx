@@ -17,9 +17,10 @@ export default function OurHistory() {
         {/* Video Embed */}
         <section className={styles.videoWrapper}>
           <iframe 
-            src="https://player.vimeo.com/video/852163648?h=2e7df6c21e&badge=0&autopause=0" 
-            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" 
-            title="Delta Health Center History"
+            src="https://www.youtube.com/embed/vpUeUcCdG90?feature=oembed" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerPolicy="strict-origin-when-cross-origin"
+            title="Delta Health Center - Pfizer Foundation"
             style={{ width: '100%', height: '100%' }}
             allowFullScreen
             frameBorder="0"

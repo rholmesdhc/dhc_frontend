@@ -19,12 +19,20 @@ const Header = () => {
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
             <span>Appointments: <a href="tel:6627418800" className={styles.phoneLink}>(662) 741-8800</a></span>
           </div>
-          <div className={styles.langWrapper}>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-            <select className={styles.langSelect} aria-label="Select Language">
-              <option value="en">English</option>
-              <option value="es">Español</option>
-            </select>
+          <div className={styles.topBarRight}>
+            <nav className={styles.topBarLinks} aria-label="Quick links">
+              <Link href="/find-a-provider" className={styles.topBarLink}>Find a Provider</Link>
+              <a href="https://pxpportal.nextgen.com/deltahealthcenter-27679/portal/#/user/login" target="_blank" rel="noopener noreferrer" className={styles.topBarLink}>Patient Portal</a>
+              <Link href="/patient-payment" className={styles.topBarLink}>Make a Payment</Link>
+              <a href="https://www.deltahealthcenter.org/donate-today-to-the-patient-assistance-fund/" target="_blank" rel="noopener noreferrer" className={styles.topBarDonate}>Donate</a>
+            </nav>
+            <div className={styles.langWrapper}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              <select className={styles.langSelect} aria-label="Select Language">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+              </select>
+            </div>
           </div>
         </div>
       </div>
@@ -63,13 +71,17 @@ const Header = () => {
                 About DHC <span className={styles.arrow}>▼</span>
               </button>
               <div className={styles.dropdownContent} role="menu">
-                <Link href="/mission-vision-values">Mission, Vision, and Values</Link>
-                <Link href="/find-a-provider">Providers</Link>
-                <Link href="/leadership">Leadership</Link>
-                <Link href="/our-ceo">Our CEO</Link>
-                <Link href="/our-history">Our Legacy</Link>
+                <Link href="/mission-vision-values" onClick={closeMenu}>Mission, Vision, and Values</Link>
+                <Link href="/leadership" onClick={closeMenu}>Leadership</Link>
+                <Link href="/our-ceo" onClick={closeMenu}>Our CEO</Link>
+                <Link href="/our-history" onClick={closeMenu}>Our Legacy</Link>
               </div>
             </div>
+
+            {/* Top-Level Providers Link */}
+            <Link href="/find-a-provider" className={styles.navLink} onClick={closeMenu}>
+              Providers
+            </Link>
 
             {/* Locations Dropdown */}
             <div className={styles.dropdown}>
@@ -135,10 +147,11 @@ const Header = () => {
                 Your Visit <span className={styles.arrow}>▼</span>
               </button>
               <div className={styles.dropdownContent} role="menu">
-                <Link href="/patient-faqs">FAQs</Link>
-                <Link href="/patient-registration">Registration</Link>
-                <Link href="/patient-rights-and-responsibilities">Rights & Responsibilities</Link>
-                <Link href="/news">Events and News</Link>
+                <Link href="/patient-faqs" onClick={closeMenu}>FAQs</Link>
+                <Link href="/patient-registration" onClick={closeMenu}>Registration</Link>
+                <Link href="/patient-rights-and-responsibilities" onClick={closeMenu}>Rights & Responsibilities</Link>
+                <a href="https://forms.cloud.microsoft/r/GnvLCWD36H" target="_blank" rel="noopener noreferrer" onClick={closeMenu}>Patient Satisfaction Survey</a>
+                <Link href="/news" onClick={closeMenu}>Events and News</Link>
               </div>
             </div>
 
@@ -146,9 +159,16 @@ const Header = () => {
 
           {/* Action Buttons */}
           <div className={styles.actions}>
-            <Link href="/patient-payment" className={`btn btn-secondary ${styles.actionBtn}`} onClick={closeMenu}>Make A Payment</Link>
-            <a href="https://pxpportal.nextgen.com/deltahealthcenter-27679/portal/#/user/login" target="_blank" rel="noopener noreferrer" className={`btn btn-primary ${styles.actionBtn}`} onClick={closeMenu}>Patient Portal</a>
-            <a href="https://www.deltahealthcenter.org/donate-today-to-the-patient-assistance-fund/" target="_blank" rel="noopener noreferrer" className={`btn ${styles.actionBtn}`} style={{ background: 'var(--color-accent)', color: 'var(--color-text-main)', boxShadow: '0 4px 14px rgba(255, 193, 7, 0.3)' }} onClick={closeMenu}>Donate Today</a>
+            <a
+              href="https://forms.cloud.microsoft/r/GnvLCWD36H"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`btn btn-primary ${styles.actionBtn} ${styles.surveyBtn}`}
+              aria-label="Take the 2026 Delta Health Center Patient Satisfaction Survey (opens in new tab)"
+              onClick={closeMenu}
+            >
+              Patient Satisfaction Survey
+            </a>
           </div>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import styles from './BehaviorHealth.module.css';
 import ProgramContactSidebar from '../../components/ProgramContactSidebar';
 
@@ -69,6 +70,13 @@ export default function BehaviorHealth() {
                 If you are in immediate crisis, please call the National Suicide Prevention Lifeline at <strong>988</strong> immediately.
               </p>
             </div>
+
+            <Link
+              href="/find-a-provider?specialty=Behavioral%20Health"
+              style={{ display: 'inline-block', color: '#0a1f59', fontFamily: "'Outfit', sans-serif", fontWeight: 800, textDecoration: 'underline', textTransform: 'uppercase', marginTop: '36px', fontSize: '1.1rem' }}
+            >
+              CLICK HERE TO MEET OUR BEHAVIORAL HEALTH PROVIDERS
+            </Link>
           </div>
 
           <ProgramContactSidebar 

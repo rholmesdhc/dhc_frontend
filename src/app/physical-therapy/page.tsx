@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import styles from './PhysicalTherapy.module.css';
 import ProgramContactSidebar from '../../components/ProgramContactSidebar';
 
@@ -62,15 +63,36 @@ export default function PhysicalTherapy() {
                 <strong>Workplace Injury Rehab:</strong> Comprehensive conditioning programs to help injured workers safely return to their occupational duties.
               </li>
             </ul>
+
+            <Link
+              href="/find-a-provider?specialty=Physical%20Therapy"
+              style={{ display: 'inline-block', color: '#0a1f59', fontFamily: "'Outfit', sans-serif", fontWeight: 800, textDecoration: 'underline', textTransform: 'uppercase', marginTop: '36px', fontSize: '1.1rem' }}
+            >
+              CLICK HERE TO MEET OUR PHYSICAL THERAPY PROVIDERS
+            </Link>
           </div>
 
-          {/* Right Column: Sidebar */}
-          <ProgramContactSidebar 
-            title="Referral Required"
-            description="In order to see our physical therapist you must have a referral from one of the DHC providers."
-            phoneDisplay="662-741-8800"
-            phoneHref="tel:6627418800"
-          />
+          {/* Right Column: Provider Card & Sidebar */}
+          <div className={styles.rightColumn}>
+            <div className={styles.providerCard}>
+              <Link href="/find-a-provider/14" className={styles.providerLink}>
+                <img
+                  src="/images/Delta_Health_Center_Providers/Lauren_Adams_Provider_3.png"
+                  alt="Dr. Lauren Adams, DPT, UDN-C"
+                  className={styles.providerPhoto}
+                />
+                <p className={styles.providerName}>Dr. Lauren Adams, DPT, UDN-C</p>
+                <p className={styles.providerRole}>Physical Therapy Director</p>
+                <span className={styles.providerBtn}>View Provider Profile</span>
+              </Link>
+            </div>
+            <ProgramContactSidebar 
+              title="Referral Required"
+              description="In order to see our physical therapist you must have a referral from one of the DHC providers."
+              phoneDisplay="662-741-8800"
+              phoneHref="tel:6627418800"
+            />
+          </div>
         </section>
       </div>
     </main>

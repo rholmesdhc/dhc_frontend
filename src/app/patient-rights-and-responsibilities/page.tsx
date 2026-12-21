@@ -1,5 +1,6 @@
 import React from 'react';
 import styles from './Rights.module.css';
+import ComplaintForm from '../../components/ComplaintForm';
 
 export const metadata = {
   title: 'Patient Rights & Responsibilities | Delta Health Center',
@@ -111,6 +112,8 @@ export default function PatientRightsAndResponsibilities() {
             </div>
 
           </div>
+
+          <ComplaintForm />
         </div>
       </section>
     </main>
